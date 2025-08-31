@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Error Handling</title>
+</head>
+
+<body>
+    <h1>Error Handling In JS</h1>
+    <script>
+        try {
+            //asking the user to enter age
+            var age = prompt("Enter your age");
+            //convert age - number
+            var age_num = Number(age);
+            if (isNaN(age_num)) {
+                alert("Please enter your age")
+
+            }
+            alert("Your age is:" + age_num);
+        } catch (error) {
+            alert("Error! Invalid age entered.")
+        }
+    </script>
+</body>
+
+</html>
